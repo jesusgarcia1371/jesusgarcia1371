@@ -19,5 +19,5 @@ Focused on TypeScript test automation across web UI, REST APIs, PostgreSQL data 
 
 #### Contact
 
-- **LinkedIn:** [linkedin.com/in/jesus-garcia-b01717457](https://www.linkedin.com/in/jesus-garcia-b01717457/)
+- **LinkedIn:** [linkedin.com/in/jesus-garcia-qa](https://www.linkedin.com/in/jesus-garcia-qa/)
 - **Email:** garciajesus01371@gmail.com
