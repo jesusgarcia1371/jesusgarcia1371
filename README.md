@@ -16,3 +16,8 @@ Focused on TypeScript test automation across web UI, REST APIs, PostgreSQL data 
 - **Automation & Testing:** Playwright, Vitest, Grafana k6, Postman / Newman, Axe-Core
 - **Languages & Validation:** TypeScript, JavaScript, SQL (PostgreSQL), Zod, OpenAPI 3.0 / Ajv
 - **Infrastructure & CI/CD:** Docker, Docker Compose, GitHub Actions, GitHub Pages
+
+#### Contact
+
+- **LinkedIn:** [linkedin.com/in/jesus-garcia-b01717457](https://www.linkedin.com/in/jesus-garcia-b01717457/)
+- **Email:** garciajesus01371@gmail.com
